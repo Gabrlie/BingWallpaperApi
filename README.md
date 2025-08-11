@@ -1,0 +1,2 @@
+# BingWallpaperApi
+基于EdgeOne边缘函数的必应每日壁纸api
